@@ -1,4 +1,3 @@
-
 # RCTF Version 1 – Gemini Output
 
 ## Formal Complaint Letter
