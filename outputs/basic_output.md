@@ -1,4 +1,3 @@
-
 ## Subject: Urgent: Consolidated Student Grievances Regarding Mess Quality, Hot Water Supply, Wi-Fi, and Noise Levels in Block B
 
 To,
